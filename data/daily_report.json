@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-29",
-  "updated_at": "04:05 Türkiye saati",
+  "updated_at": "11:16 Türkiye saati",
   "data_layer": {
     "crypto_source": "Binance USD-M Futures public data",
     "macro_source": "Yahoo Finance + CoinGecko global",
@@ -39,7 +39,7 @@
       "delta_ratio"
     ],
     "crypto_fallback": "Yahoo Finance spot fallback fills price/volume when Binance Futures is unavailable from GitHub Actions",
-    "futures_patch_updated_at": "2026-12-29T01:08:37Z",
+    "futures_patch_updated_at": "2026-12-29T08:18:36Z",
     "futures_patch_ready_count": 0,
     "futures_patch_symbols": 15,
     "futures_patch_note": "Tries fapi, fapi1, fapi2, fapi3, fapi4 for premium/OI/taker/delta."
@@ -54,65 +54,65 @@
     "summary": "Pazartesi günleri haftalık yön, güçlenenler ve zayıflayanlar özetlenir. Diğer günlerde haftanın mevcut izleme durumu gösterilir.",
     "items": [
       "Kripto ortalama: 0.00%",
-      "BIST öncelik ortalama: -0.15%",
+      "BIST öncelik ortalama: 0.48%",
       "Delta/OI/Funding verisi coin öneri motoruna aktarılır"
     ]
   },
   "macro": [
     {
       "name": "DXY",
-      "change_pct": 0.2923,
+      "change_pct": 0.0827,
       "note": "DXY net yön üretmiyor. Destek ve direnç arası takip edilmeli.",
-      "value": 106.37,
+      "value": 106.488,
       "data_ready": true
     },
     {
       "name": "BIST 100",
-      "change_pct": -0.1884,
-      "note": "BIST 100 net yön üretmiyor. Destek ve direnç arası takip edilmeli.",
-      "value": 11073.5,
+      "change_pct": 1.3797,
+      "note": "BIST 100 tarafında alıcılar güçleniyor. Direnç üstü kalıcılık izlenmeli.",
+      "value": 11195.6602,
       "data_ready": true
     },
     {
       "name": "TOTAL",
-      "change_pct": -1.8678,
-      "note": "Toplam kripto piyasa değeri yaklaşık 1,802,624,620,161.64 USD.",
-      "value": 1802624620161.64,
+      "change_pct": -1.8791,
+      "note": "Toplam kripto piyasa değeri yaklaşık 1,773,203,084,626.69 USD.",
+      "value": 1773203084626.69,
       "data_ready": true
     },
     {
       "name": "TOTAL2",
-      "change_pct": -1.8678,
-      "note": "BTC hariç piyasa değeri yaklaşık 821,376,723,924.37 USD. Altcoin geniş piyasa gücü için izlenir.",
-      "value": 821376723924.37,
+      "change_pct": -1.8791,
+      "note": "BTC hariç piyasa değeri yaklaşık 794,240,713,244.39 USD. Altcoin geniş piyasa gücü için izlenir.",
+      "value": 794240713244.39,
       "data_ready": true
     },
     {
       "name": "TOTAL3",
-      "change_pct": -1.8678,
-      "note": "BTC ve ETH hariç piyasa değeri yaklaşık 629,945,199,761.69 USD. Altcoin risk iştahı için ana filtredir.",
-      "value": 629945199761.69,
+      "change_pct": -1.8791,
+      "note": "BTC ve ETH hariç piyasa değeri yaklaşık 603,743,732,659.86 USD. Altcoin risk iştahı için ana filtredir.",
+      "value": 603743732659.86,
       "data_ready": true
     },
     {
       "name": "BTC Dominance",
       "change_pct": null,
-      "note": "BTC piyasa payı yaklaşık %54.4344. BTC ağırlığı artarsa altcoinlerde seçici olmak gerekir.",
-      "value": 54.4344,
+      "note": "BTC piyasa payı yaklaşık %55.2087. BTC ağırlığı artarsa altcoinlerde seçici olmak gerekir.",
+      "value": 55.2087,
       "data_ready": true
     },
     {
       "name": "ETH Dominance",
       "change_pct": null,
-      "note": "ETH piyasa payı yaklaşık %10.6196. Altcoin iştahı için izlenir.",
-      "value": 10.6196,
+      "note": "ETH piyasa payı yaklaşık %10.7431. Altcoin iştahı için izlenir.",
+      "value": 10.7431,
       "data_ready": true
     },
     {
       "name": "USDT.D",
       "change_pct": null,
-      "note": "USDT piyasa payı yaklaşık %9.3668. Yükseliş riskten kaçışı, düşüş risk iştahını gösterebilir.",
-      "value": 9.3668,
+      "note": "USDT piyasa payı yaklaşık %9.5701. Yükseliş riskten kaçışı, düşüş risk iştahını gösterebilir.",
+      "value": 9.5701,
       "data_ready": true
     }
   ],
@@ -124,7 +124,7 @@
     },
     {
       "name": "BIST öncelikli ortalama",
-      "change_pct": -0.1524,
+      "change_pct": 0.4763,
       "note": "SASA, ZOREN ve HEKTAŞ takip listesinin ortalama değişimi."
     }
   ],
@@ -133,20 +133,15 @@
       "name": "Bitcoin",
       "symbol": "BTCUSDT",
       "currency": " $",
-      "last_price": 48864.2891,
-      "change_pct": -0.7569,
+      "last_price": 48436.8906,
+      "change_pct": -1.0786,
       "support": 43988.5391,
-      "resistance": 50420.1289,
+      "resistance": 49856.1289,
       "volume_status": "Normal",
       "trend": "Kararsız",
       "comment": "Bitcoin Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.76%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -1.08%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 59959.4844,
-          "volume": 22356818350.0
-        },
         {
           "date": "2026-11-30",
           "close": 59535.6602,
@@ -288,9 +283,14 @@
           "volume": 16169151815.0
         },
         {
+          "date": "2026-12-28",
+          "close": 48965.0312,
+          "volume": 20503881754.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 48864.2891,
-          "volume": 21312000000.0
+          "close": 48436.8906,
+          "volume": 19372541952.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -305,20 +305,15 @@
       "name": "Ethereum",
       "symbol": "ETHUSDT",
       "currency": " $",
-      "last_price": 1569.9301,
-      "change_pct": -0.4832,
+      "last_price": 1551.1801,
+      "change_pct": -1.3802,
       "support": 1358.8394,
       "resistance": 1587.8247,
-      "volume_status": "Normal",
+      "volume_status": "Zayıf",
       "trend": "Kararsız",
       "comment": "Ethereum Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.48%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -1.38%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 1654.6525,
-          "volume": 8152288900.0
-        },
         {
           "date": "2026-11-30",
           "close": 1663.0746,
@@ -460,9 +455,14 @@
           "volume": 5771335960.0
         },
         {
+          "date": "2026-12-28",
+          "close": 1572.8896,
+          "volume": 6950342413.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 1569.9301,
-          "volume": 7200580096.0
+          "close": 1551.1801,
+          "volume": 6538288128.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -477,20 +477,15 @@
       "name": "Solana",
       "symbol": "SOLUSDT",
       "currency": " $",
-      "last_price": 59.72,
-      "change_pct": -0.0449,
+      "last_price": 59.55,
+      "change_pct": -0.7717,
       "support": 54.1541,
-      "resistance": 62.3841,
+      "resistance": 61.3613,
       "volume_status": "Zayıf",
       "trend": "Kararsız",
       "comment": "Solana Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.04%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.77%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 71.3433,
-          "volume": 2135414061.0
-        },
         {
           "date": "2026-11-30",
           "close": 72.4694,
@@ -632,9 +627,14 @@
           "volume": 1214032893.0
         },
         {
+          "date": "2026-12-28",
+          "close": 60.0131,
+          "volume": 1453219494.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 59.72,
-          "volume": 1438660864.0
+          "close": 59.55,
+          "volume": 1274560000.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -649,20 +649,15 @@
       "name": "BNB",
       "symbol": "BNBUSDT",
       "currency": " $",
-      "last_price": 460.54,
-      "change_pct": -0.7627,
+      "last_price": 460.61,
+      "change_pct": -0.3821,
       "support": 429.8341,
       "resistance": 467.6403,
       "volume_status": "Normal",
       "trend": "Kararsız",
       "comment": "BNB Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.76%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.38%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 554.5412,
-          "volume": 890010625.0
-        },
         {
           "date": "2026-11-30",
           "close": 554.0026,
@@ -804,9 +799,14 @@
           "volume": 547414809.0
         },
         {
+          "date": "2026-12-28",
+          "close": 462.3769,
+          "volume": 588795220.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 460.54,
-          "volume": 586648704.0
+          "close": 460.61,
+          "volume": 554163392.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -821,20 +821,15 @@
       "name": "XRP",
       "symbol": "XRPUSDT",
       "currency": " $",
-      "last_price": 0.7674,
-      "change_pct": -2.7746,
+      "last_price": 0.7581,
+      "change_pct": -1.826,
       "support": 0.7331,
       "resistance": 0.8189,
       "volume_status": "Zayıf",
       "trend": "Kararsız",
       "comment": "XRP Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -2.77%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -1.83%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 0.939,
-          "volume": 1383750624.0
-        },
         {
           "date": "2026-11-30",
           "close": 0.9421,
@@ -976,9 +971,14 @@
           "volume": 808054804.0
         },
         {
+          "date": "2026-12-28",
+          "close": 0.7722,
+          "volume": 1115114415.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 0.7674,
-          "volume": 1110456576.0
+          "close": 0.7581,
+          "volume": 1065111936.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -993,20 +993,15 @@
       "name": "Cardano",
       "symbol": "ADAUSDT",
       "currency": " $",
-      "last_price": 0.123,
-      "change_pct": -0.6462,
+      "last_price": 0.1233,
+      "change_pct": 0.0,
       "support": 0.1176,
       "resistance": 0.1337,
       "volume_status": "Normal",
       "trend": "Kararsız",
       "comment": "Cardano Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.65%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim +0.00%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 0.1442,
-          "volume": 175472296.0
-        },
         {
           "date": "2026-11-30",
           "close": 0.1473,
@@ -1148,9 +1143,14 @@
           "volume": 191110548.0
         },
         {
+          "date": "2026-12-28",
+          "close": 0.1233,
+          "volume": 203912273.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 0.123,
-          "volume": 204206432.0
+          "close": 0.1233,
+          "volume": 212755424.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -1165,20 +1165,15 @@
       "name": "Dogecoin",
       "symbol": "DOGEUSDT",
       "currency": " $",
-      "last_price": 0.0472,
-      "change_pct": -1.6667,
+      "last_price": 0.0468,
+      "change_pct": -1.4737,
       "support": 0.0441,
       "resistance": 0.0511,
-      "volume_status": "Normal",
+      "volume_status": "Zayıf",
       "trend": "Kararsız",
       "comment": "Dogecoin Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -1.67%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -1.47%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 0.0574,
-          "volume": 391523612.0
-        },
         {
           "date": "2026-11-30",
           "close": 0.0593,
@@ -1320,9 +1315,14 @@
           "volume": 295123036.0
         },
         {
+          "date": "2026-12-28",
+          "close": 0.0475,
+          "volume": 353959451.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 0.0472,
-          "volume": 345756992.0
+          "close": 0.0468,
+          "volume": 316332096.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -1337,20 +1337,15 @@
       "name": "Avalanche",
       "symbol": "AVAXUSDT",
       "currency": " $",
-      "last_price": 5.598,
-      "change_pct": -1.8325,
+      "last_price": 5.585,
+      "change_pct": -0.824,
       "support": 5.4953,
       "resistance": 6.1409,
       "volume_status": "Normal",
-      "trend": "Kararsız",
+      "trend": "Zayıflıyor",
       "comment": "Avalanche Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -1.83%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.82%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 6.3788,
-          "volume": 216261129.0
-        },
         {
           "date": "2026-11-30",
           "close": 6.5805,
@@ -1492,9 +1487,14 @@
           "volume": 74301481.0
         },
         {
+          "date": "2026-12-28",
+          "close": 5.6314,
+          "volume": 96324625.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 5.598,
-          "volume": 96075464.0
+          "close": 5.585,
+          "volume": 90947568.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -1509,20 +1509,15 @@
       "name": "Chainlink",
       "symbol": "LINKUSDT",
       "currency": " $",
-      "last_price": 7.51,
-      "change_pct": -2.4523,
+      "last_price": 7.587,
+      "change_pct": 0.1743,
       "support": 6.8836,
       "resistance": 7.9457,
       "volume_status": "Normal",
-      "trend": "Kararsız",
+      "trend": "Güçleniyor",
       "comment": "Chainlink Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -2.45%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim +0.17%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 9.1462,
-          "volume": 270884476.0
-        },
         {
           "date": "2026-11-30",
           "close": 9.2183,
@@ -1664,9 +1659,14 @@
           "volume": 97939199.0
         },
         {
+          "date": "2026-12-28",
+          "close": 7.5738,
+          "volume": 114389562.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 7.51,
-          "volume": 115783112.0
+          "close": 7.587,
+          "volume": 130219568.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -1681,20 +1681,15 @@
       "name": "Polkadot",
       "symbol": "DOTUSDT",
       "currency": " $",
-      "last_price": 0.5139,
-      "change_pct": -3.056,
-      "support": 0.5139,
+      "last_price": 0.5158,
+      "change_pct": -1.3578,
+      "support": 0.5158,
       "resistance": 0.5954,
       "volume_status": "Normal",
       "trend": "Zayıflıyor",
       "comment": "Polkadot Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -3.06%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -1.36%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 0.6305,
-          "volume": 61101195.0
-        },
         {
           "date": "2026-11-30",
           "close": 0.6597,
@@ -1836,9 +1831,14 @@
           "volume": 38226583.0
         },
         {
+          "date": "2026-12-28",
+          "close": 0.5229,
+          "volume": 46498725.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 0.5139,
-          "volume": 46559340.0
+          "close": 0.5158,
+          "volume": 47033712.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -1853,20 +1853,15 @@
       "name": "Litecoin",
       "symbol": "LTCUSDT",
       "currency": " $",
-      "last_price": 39.744,
-      "change_pct": -4.9448,
-      "support": 35.9194,
+      "last_price": 39.548,
+      "change_pct": -0.7003,
+      "support": 35.9441,
       "resistance": 43.9029,
       "volume_status": "Artıyor",
       "trend": "Kararsız",
       "comment": "Litecoin Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -4.94%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.70%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 43.6348,
-          "volume": 160123511.0
-        },
         {
           "date": "2026-11-30",
           "close": 43.8584,
@@ -2008,9 +2003,14 @@
           "volume": 146882044.0
         },
         {
+          "date": "2026-12-28",
+          "close": 39.8269,
+          "volume": 205076140.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 39.744,
-          "volume": 206042304.0
+          "close": 39.548,
+          "volume": 197756144.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -2034,11 +2034,6 @@
       "comment": "Arbitrum Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
       "compare": "Yedek kaynağa göre 24 saatlik değişim +0.00%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 0.0006,
-          "volume": 0.0
-        },
         {
           "date": "2026-11-30",
           "close": 0.0006,
@@ -2180,6 +2175,11 @@
           "volume": 0.0
         },
         {
+          "date": "2026-12-28",
+          "close": 0.0006,
+          "volume": 0.0
+        },
+        {
           "date": "2026-12-29",
           "close": 0.0006,
           "volume": 1.0
@@ -2197,20 +2197,15 @@
       "name": "Optimism",
       "symbol": "OPUSDT",
       "currency": " $",
-      "last_price": 0.0608,
-      "change_pct": -2.2508,
+      "last_price": 0.0615,
+      "change_pct": 0.8197,
       "support": 0.0585,
       "resistance": 0.0655,
       "volume_status": "Normal",
-      "trend": "Kararsız",
+      "trend": "Güçleniyor",
       "comment": "Optimism Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -2.25%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim +0.82%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 0.0699,
-          "volume": 60817355.0
-        },
         {
           "date": "2026-11-30",
           "close": 0.0711,
@@ -2352,9 +2347,14 @@
           "volume": 22515250.0
         },
         {
+          "date": "2026-12-28",
+          "close": 0.061,
+          "volume": 26612152.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 0.0608,
-          "volume": 26729948.0
+          "close": 0.0615,
+          "volume": 26923144.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -2369,20 +2369,15 @@
       "name": "NEAR",
       "symbol": "NEARUSDT",
       "currency": " $",
-      "last_price": 2.191,
-      "change_pct": -0.1822,
+      "last_price": 2.2186,
+      "change_pct": 0.8042,
       "support": 2.1753,
-      "resistance": 2.8109,
+      "resistance": 2.6159,
       "volume_status": "Normal",
-      "trend": "Zayıflıyor",
+      "trend": "Kararsız",
       "comment": "NEAR Binance Futures verisi alınamadığı için spot fiyat/hacim yedeğiyle izlendi. Futures delta/OI gelirse ayrıca skorlanır.",
-      "compare": "Yedek kaynağa göre 24 saatlik değişim -0.18%.",
+      "compare": "Yedek kaynağa göre 24 saatlik değişim +0.80%.",
       "history": [
-        {
-          "date": "2026-11-29",
-          "close": 2.9631,
-          "volume": 364862625.0
-        },
         {
           "date": "2026-11-30",
           "close": 3.1288,
@@ -2524,9 +2519,14 @@
           "volume": 225808089.0
         },
         {
+          "date": "2026-12-28",
+          "close": 2.2009,
+          "volume": 292781908.0
+        },
+        {
           "date": "2026-12-29",
-          "close": 2.191,
-          "volume": 296876896.0
+          "close": 2.2186,
+          "volume": 289253280.0
         }
       ],
       "fallback_source": "Yahoo Finance spot fallback",
@@ -2564,20 +2564,15 @@
       "name": "Altın",
       "symbol": "GC=F",
       "currency": " $",
-      "last_price": 3615.6001,
-      "change_pct": -0.8528,
-      "support": 3607.3,
+      "last_price": 3626.2,
+      "change_pct": 0.6411,
+      "support": 3603.1001,
       "resistance": 3801.8,
       "volume_status": "Zayıf",
-      "trend": "Zayıflıyor",
+      "trend": "Kararsız",
       "comment": "Altın net yön üretmiyor. Destek ve direnç arası takip edilmeli.",
-      "compare": "Düne göre değişim -0.85%.",
+      "compare": "Düne göre değişim +0.64%.",
       "history": [
-        {
-          "date": "2026-11-13",
-          "close": 3886.3,
-          "volume": 155960.0
-        },
         {
           "date": "2026-11-16",
           "close": 3853.0,
@@ -2716,12 +2711,17 @@
         {
           "date": "2026-12-24",
           "close": 3646.7,
-          "volume": 89293.0
+          "volume": 65155.0
         },
         {
           "date": "2026-12-28",
-          "close": 3615.6001,
-          "volume": 3753.0
+          "close": 3603.1001,
+          "volume": 65155.0
+        },
+        {
+          "date": "2026-12-29",
+          "close": 3626.2,
+          "volume": 23300.0
         }
       ]
     },
@@ -2729,20 +2729,15 @@
       "name": "Brent Petrol",
       "symbol": "BZ=F",
       "currency": " $",
-      "last_price": 88.07,
-      "change_pct": -3.0066,
+      "last_price": 88.39,
+      "change_pct": -1.9523,
       "support": 83.17,
-      "resistance": 95.66,
+      "resistance": 95.33,
       "volume_status": "Zayıf",
       "trend": "Kararsız",
       "comment": "Brent Petrol net yön üretmiyor. Destek ve direnç arası takip edilmeli.",
-      "compare": "Düne göre değişim -3.01%.",
+      "compare": "Düne göre değişim -1.95%.",
       "history": [
-        {
-          "date": "2026-11-13",
-          "close": 95.84,
-          "volume": 24085.0
-        },
         {
           "date": "2026-11-16",
           "close": 92.44,
@@ -2881,12 +2876,17 @@
         {
           "date": "2026-12-24",
           "close": 90.8,
-          "volume": 22265.0
+          "volume": 8671.0
         },
         {
           "date": "2026-12-28",
-          "close": 88.07,
-          "volume": 179.0
+          "close": 90.15,
+          "volume": 8671.0
+        },
+        {
+          "date": "2026-12-29",
+          "close": 88.39,
+          "volume": 2620.0
         }
       ]
     }
@@ -2896,14 +2896,14 @@
       "name": "SASA",
       "symbol": "SASA.IS",
       "currency": " ₺",
-      "last_price": 1.26,
-      "change_pct": -1.5625,
+      "last_price": 1.24,
+      "change_pct": -1.5873,
       "support": 1.22,
       "resistance": 1.47,
       "volume_status": "Zayıf",
       "trend": "Zayıflıyor",
       "comment": "SASA tarafında satış baskısı var. Destek kaybı risk artırır.",
-      "compare": "Düne göre değişim -1.56%.",
+      "compare": "Düne göre değişim -1.59%.",
       "history": [
         {
           "date": "2026-11-17",
@@ -3049,6 +3049,11 @@
           "date": "2026-12-25",
           "close": 1.26,
           "volume": 346638312.0
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1.24,
+          "volume": 158700455.0
         }
       ],
       "bist_extra": "Fiyat ve hacim gecikmeli günlük veriyle izleniyor. Yabancı para akışı, kurum dağılımı, kademe ve takas detayı veri kaynağına bağlıdır; veri yoksa uydurulmaz."
@@ -3057,14 +3062,14 @@
       "name": "ZOREN",
       "symbol": "ZOREN.IS",
       "currency": " ₺",
-      "last_price": 1.14,
-      "change_pct": 1.7857,
+      "last_price": 1.19,
+      "change_pct": 4.386,
       "support": 1.1,
       "resistance": 1.29,
-      "volume_status": "Zayıf",
+      "volume_status": "Normal",
       "trend": "Kararsız",
       "comment": "ZOREN net yön üretmiyor. Destek ve direnç arası takip edilmeli.",
-      "compare": "Düne göre değişim +1.79%.",
+      "compare": "Düne göre değişim +4.39%.",
       "history": [
         {
           "date": "2026-11-17",
@@ -3210,6 +3215,11 @@
           "date": "2026-12-25",
           "close": 1.14,
           "volume": 13037756.0
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1.19,
+          "volume": 16928727.0
         }
       ],
       "bist_extra": "Fiyat ve hacim gecikmeli günlük veriyle izleniyor. Yabancı para akışı, kurum dağılımı, kademe ve takas detayı veri kaynağına bağlıdır; veri yoksa uydurulmaz."
@@ -3218,14 +3228,14 @@
       "name": "HEKTAŞ",
       "symbol": "HEKTS.IS",
       "currency": " ₺",
-      "last_price": 1.46,
-      "change_pct": -0.6803,
+      "last_price": 1.44,
+      "change_pct": -1.3699,
       "support": 1.39,
       "resistance": 1.58,
       "volume_status": "Zayıf",
       "trend": "Kararsız",
       "comment": "HEKTAŞ net yön üretmiyor. Destek ve direnç arası takip edilmeli.",
-      "compare": "Düne göre değişim -0.68%.",
+      "compare": "Düne göre değişim -1.37%.",
       "history": [
         {
           "date": "2026-11-17",
@@ -3371,6 +3381,11 @@
           "date": "2026-12-25",
           "close": 1.46,
           "volume": 41782738.0
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1.44,
+          "volume": 20653956.0
         }
       ],
       "bist_extra": "Fiyat ve hacim gecikmeli günlük veriyle izleniyor. Yabancı para akışı, kurum dağılımı, kademe ve takas detayı veri kaynağına bağlıdır; veri yoksa uydurulmaz."
@@ -3379,17 +3394,17 @@
   "opportunities": [
     {
       "name": "ZOREN",
-      "change_pct": 1.7857,
-      "note": "Trend: Kararsız. Hacim: Zayıf."
+      "change_pct": 4.386,
+      "note": "Trend: Kararsız. Hacim: Normal."
     },
     {
       "name": "HEKTAŞ",
-      "change_pct": -0.6803,
+      "change_pct": -1.3699,
       "note": "Trend: Kararsız. Hacim: Zayıf."
     },
     {
       "name": "SASA",
-      "change_pct": -1.5625,
+      "change_pct": -1.5873,
       "note": "Trend: Zayıflıyor. Hacim: Zayıf."
     },
     {
@@ -3426,44 +3441,44 @@
       "regime": "SHORT ağırlıklı / risk-off",
       "direction_bias": "SHORT",
       "risk_on_score": 0,
-      "risk_off_score": 73,
+      "risk_off_score": 53,
       "summary": "Makro tablo temkinli. TOTAL/TOTAL3 zayıflığı ve DXY etkisi short adaylarını öne çıkarabilir.",
       "missing_data": []
     },
-    "summary": "En güçlü aday: Litecoin SHORT (100/100).",
+    "summary": "En güçlü aday: Avalanche SHORT (80.0/100).",
     "top_candidates": [
       {
-        "symbol": "LTCUSDT",
-        "name": "Litecoin",
+        "symbol": "AVAXUSDT",
+        "name": "Avalanche",
         "direction": "SHORT",
-        "score": 100,
+        "score": 80.0,
         "action": "SHORT adayı",
-        "price_change_pct": -4.9448,
-        "relative_to_btc_pct": -4.1879,
+        "price_change_pct": -0.824,
+        "relative_to_btc_pct": 0.25460000000000005,
         "score_breakdown": {
           "base_macro": 51,
-          "trend": 18,
-          "volume": 12,
-          "relative_strength": 20.94,
+          "trend": 25.3,
+          "volume": 5,
+          "relative_strength": -1.27,
           "futures": 0,
           "location": 0
         },
-        "higher_tf": "1h",
-        "setup_tf": "15m",
+        "higher_tf": "4h / 1h",
+        "setup_tf": "30m / 15m",
         "entry_tf": "5m",
-        "style": "Gün içi momentum",
-        "timeframe_note": "Hareket güçlü; 15m yapı ve 5m tetik beklenmeli.",
+        "style": "Trend devamı",
+        "timeframe_note": "Üst zaman dilimi yönü bozmadan 15m-30m setup aranmalı.",
         "reasons": [
           "Makro rejim: SHORT ağırlıklı / risk-off.",
-          "Trend: Kararsız, hacim: Artıyor.",
-          "Fiyat değişim: -4.9448%, BTC'ye göre fark: -4.1879 puan.",
+          "Trend: Zayıflıyor, hacim: Normal.",
+          "Fiyat değişim: -0.8240%, BTC'ye göre fark: 0.2546 puan.",
           "Delta oranı: -, taker al/sat: -.",
           "OI değişim: -, funding: -.",
           "Fiyat destek/direnç arasında.",
           "Eksik coin verisi: delta, OI değişim, taker al/sat, funding."
         ],
-        "entry_plan": "15m direnç retesti veya destek kırılımı beklenir. 5m negatif delta/taker teyidi aranır.",
-        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 43.9029 $.",
+        "entry_plan": "30m / 15m direnç retesti veya destek kırılımı beklenir. 5m negatif delta/taker teyidi aranır.",
+        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 6.1409 $.",
         "futures_metrics": {
           "data_ready": false,
           "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
@@ -3475,15 +3490,15 @@
         "symbol": "DOTUSDT",
         "name": "Polkadot",
         "direction": "SHORT",
-        "score": 86.7,
-        "action": "SHORT adayı",
-        "price_change_pct": -3.056,
-        "relative_to_btc_pct": -2.2991,
+        "score": 69.8,
+        "action": "İzleme / SHORT eğilimi",
+        "price_change_pct": -1.3578,
+        "relative_to_btc_pct": -0.2791999999999999,
         "score_breakdown": {
           "base_macro": 51,
-          "trend": 34.22,
+          "trend": 27.43,
           "volume": 5,
-          "relative_strength": 11.5,
+          "relative_strength": 1.4,
           "futures": 0,
           "location": -15
         },
@@ -3495,7 +3510,7 @@
         "reasons": [
           "Makro rejim: SHORT ağırlıklı / risk-off.",
           "Trend: Zayıflıyor, hacim: Normal.",
-          "Fiyat değişim: -3.0560%, BTC'ye göre fark: -2.2991 puan.",
+          "Fiyat değişim: -1.3578%, BTC'ye göre fark: -0.2792 puan.",
           "Delta oranı: -, taker al/sat: -.",
           "OI değişim: -, funding: -.",
           "Fiyat desteğe çok yakın; short için geç kalma riski var.",
@@ -3511,96 +3526,18 @@
         }
       },
       {
-        "symbol": "LINKUSDT",
-        "name": "Chainlink",
+        "symbol": "LTCUSDT",
+        "name": "Litecoin",
         "direction": "SHORT",
-        "score": 74.3,
-        "action": "SHORT adayı",
-        "price_change_pct": -2.4523,
-        "relative_to_btc_pct": -1.6954000000000002,
-        "score_breakdown": {
-          "base_macro": 51,
-          "trend": 9.81,
-          "volume": 5,
-          "relative_strength": 8.48,
-          "futures": 0,
-          "location": 0
-        },
-        "higher_tf": "1h",
-        "setup_tf": "15m",
-        "entry_tf": "5m / 3m",
-        "style": "Seçici kısa vade",
-        "timeframe_note": "Piyasa kararsız; destek/direnç teyidi olmadan işlem aranmaz.",
-        "reasons": [
-          "Makro rejim: SHORT ağırlıklı / risk-off.",
-          "Trend: Kararsız, hacim: Normal.",
-          "Fiyat değişim: -2.4523%, BTC'ye göre fark: -1.6954 puan.",
-          "Delta oranı: -, taker al/sat: -.",
-          "OI değişim: -, funding: -.",
-          "Fiyat destek/direnç arasında.",
-          "Eksik coin verisi: delta, OI değişim, taker al/sat, funding."
-        ],
-        "entry_plan": "15m direnç retesti veya destek kırılımı beklenir. 5m / 3m negatif delta/taker teyidi aranır.",
-        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 7.9457 $.",
-        "futures_metrics": {
-          "data_ready": false,
-          "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
-          "status_note": "Binance Futures public endpoints returned no usable futures metrics",
-          "patch_error_sample": "https://fapi3.binance.com -> HTTP 429:  | https://fapi4.binance.com -> HTTP 429: "
-        }
-      },
-      {
-        "symbol": "OPUSDT",
-        "name": "Optimism",
-        "direction": "SHORT",
-        "score": 72.5,
-        "action": "SHORT adayı",
-        "price_change_pct": -2.2508,
-        "relative_to_btc_pct": -1.4939,
-        "score_breakdown": {
-          "base_macro": 51,
-          "trend": 9.0,
-          "volume": 5,
-          "relative_strength": 7.47,
-          "futures": 0,
-          "location": 0
-        },
-        "higher_tf": "1h",
-        "setup_tf": "15m",
-        "entry_tf": "5m / 3m",
-        "style": "Seçici kısa vade",
-        "timeframe_note": "Piyasa kararsız; destek/direnç teyidi olmadan işlem aranmaz.",
-        "reasons": [
-          "Makro rejim: SHORT ağırlıklı / risk-off.",
-          "Trend: Kararsız, hacim: Normal.",
-          "Fiyat değişim: -2.2508%, BTC'ye göre fark: -1.4939 puan.",
-          "Delta oranı: -, taker al/sat: -.",
-          "OI değişim: -, funding: -.",
-          "Fiyat destek/direnç arasında.",
-          "Eksik coin verisi: delta, OI değişim, taker al/sat, funding."
-        ],
-        "entry_plan": "15m direnç retesti veya destek kırılımı beklenir. 5m / 3m negatif delta/taker teyidi aranır.",
-        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 0.0655 $.",
-        "futures_metrics": {
-          "data_ready": false,
-          "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
-          "status_note": "Binance Futures public endpoints returned no usable futures metrics",
-          "patch_error_sample": "https://fapi3.binance.com -> HTTP 429:  | https://fapi4.binance.com -> HTTP 429: "
-        }
-      },
-      {
-        "symbol": "AVAXUSDT",
-        "name": "Avalanche",
-        "direction": "SHORT",
-        "score": 68.7,
+        "score": 63.9,
         "action": "İzleme / SHORT eğilimi",
-        "price_change_pct": -1.8325,
-        "relative_to_btc_pct": -1.0756000000000001,
+        "price_change_pct": -0.7003,
+        "relative_to_btc_pct": 0.37829999999999997,
         "score_breakdown": {
           "base_macro": 51,
-          "trend": 7.33,
-          "volume": 5,
-          "relative_strength": 5.38,
+          "trend": 2.8,
+          "volume": 12,
+          "relative_strength": -1.89,
           "futures": 0,
           "location": 0
         },
@@ -3611,74 +3548,35 @@
         "timeframe_note": "Piyasa kararsız; destek/direnç teyidi olmadan işlem aranmaz.",
         "reasons": [
           "Makro rejim: SHORT ağırlıklı / risk-off.",
-          "Trend: Kararsız, hacim: Normal.",
-          "Fiyat değişim: -1.8325%, BTC'ye göre fark: -1.0756 puan.",
+          "Trend: Kararsız, hacim: Artıyor.",
+          "Fiyat değişim: -0.7003%, BTC'ye göre fark: 0.3783 puan.",
           "Delta oranı: -, taker al/sat: -.",
           "OI değişim: -, funding: -.",
           "Fiyat destek/direnç arasında.",
           "Eksik coin verisi: delta, OI değişim, taker al/sat, funding."
         ],
         "entry_plan": "15m direnç retesti veya destek kırılımı beklenir. 5m / 3m negatif delta/taker teyidi aranır.",
-        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 6.1409 $.",
+        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 43.9029 $.",
         "futures_metrics": {
           "data_ready": false,
           "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
           "status_note": "Binance Futures public endpoints returned no usable futures metrics",
           "patch_error_sample": "https://fapi3.binance.com -> HTTP 429:  | https://fapi4.binance.com -> HTTP 429: "
-        }
-      },
-      {
-        "symbol": "DOGEUSDT",
-        "name": "Dogecoin",
-        "direction": "SHORT",
-        "score": 67.2,
-        "action": "İzleme / SHORT eğilimi",
-        "price_change_pct": -1.6667,
-        "relative_to_btc_pct": -0.9098,
-        "score_breakdown": {
-          "base_macro": 51,
-          "trend": 6.67,
-          "volume": 5,
-          "relative_strength": 4.55,
-          "futures": 0,
-          "location": 0
-        },
-        "higher_tf": "1h",
-        "setup_tf": "15m",
-        "entry_tf": "5m / 3m",
-        "style": "Seçici kısa vade",
-        "timeframe_note": "Piyasa kararsız; destek/direnç teyidi olmadan işlem aranmaz.",
-        "reasons": [
-          "Makro rejim: SHORT ağırlıklı / risk-off.",
-          "Trend: Kararsız, hacim: Normal.",
-          "Fiyat değişim: -1.6667%, BTC'ye göre fark: -0.9098 puan.",
-          "Delta oranı: -, taker al/sat: -.",
-          "OI değişim: -, funding: -.",
-          "Fiyat destek/direnç arasında.",
-          "Eksik coin verisi: delta, OI değişim, taker al/sat, funding."
-        ],
-        "entry_plan": "15m direnç retesti veya destek kırılımı beklenir. 5m / 3m negatif delta/taker teyidi aranır.",
-        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 0.0511 $.",
-        "futures_metrics": {
-          "data_ready": false,
-          "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
-          "status_note": "Binance Futures public endpoints returned no usable futures metrics",
-          "patch_error_sample": "https://fapi3.binance.com -> Expecting value: line 1 column 1 (char 0) | https://fapi4.binance.com -> Expecting value: line 1 column 1 (char 0)"
         }
       },
       {
         "symbol": "BNBUSDT",
         "name": "BNB",
         "direction": "SHORT",
-        "score": 67.1,
+        "score": 62.0,
         "action": "İzleme / SHORT eğilimi",
-        "price_change_pct": -0.7627,
-        "relative_to_btc_pct": -0.005800000000000027,
+        "price_change_pct": -0.3821,
+        "relative_to_btc_pct": 0.6965,
         "score_breakdown": {
           "base_macro": 51,
-          "trend": 3.05,
+          "trend": 1.53,
           "volume": 5,
-          "relative_strength": 0.03,
+          "relative_strength": -3.48,
           "futures": 0,
           "location": 8
         },
@@ -3690,7 +3588,7 @@
         "reasons": [
           "Makro rejim: SHORT ağırlıklı / risk-off.",
           "Trend: Kararsız, hacim: Normal.",
-          "Fiyat değişim: -0.7627%, BTC'ye göre fark: -0.0058 puan.",
+          "Fiyat değişim: -0.3821%, BTC'ye göre fark: 0.6965 puan.",
           "Delta oranı: -, taker al/sat: -.",
           "OI değişim: -, funding: -.",
           "Fiyat direnç bölgesine yakın; red teyidi aranabilir.",
@@ -3703,6 +3601,123 @@
           "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
           "status_note": "Binance Futures public endpoints returned no usable futures metrics",
           "patch_error_sample": "https://fapi3.binance.com -> Expecting value: line 1 column 1 (char 0) | https://fapi4.binance.com -> Expecting value: line 1 column 1 (char 0)"
+        }
+      },
+      {
+        "symbol": "ETHUSDT",
+        "name": "Ethereum",
+        "direction": "SHORT",
+        "score": 60.0,
+        "action": "İzleme / SHORT eğilimi",
+        "price_change_pct": -1.3802,
+        "relative_to_btc_pct": -0.3016000000000001,
+        "score_breakdown": {
+          "base_macro": 51,
+          "trend": 5.52,
+          "volume": -6,
+          "relative_strength": 1.51,
+          "futures": 0,
+          "location": 8
+        },
+        "higher_tf": "1h",
+        "setup_tf": "15m",
+        "entry_tf": "5m / 3m",
+        "style": "Seçici kısa vade",
+        "timeframe_note": "Piyasa kararsız; destek/direnç teyidi olmadan işlem aranmaz.",
+        "reasons": [
+          "Makro rejim: SHORT ağırlıklı / risk-off.",
+          "Trend: Kararsız, hacim: Zayıf.",
+          "Fiyat değişim: -1.3802%, BTC'ye göre fark: -0.3016 puan.",
+          "Delta oranı: -, taker al/sat: -.",
+          "OI değişim: -, funding: -.",
+          "Fiyat direnç bölgesine yakın; red teyidi aranabilir.",
+          "Eksik coin verisi: delta, OI değişim, taker al/sat, funding."
+        ],
+        "entry_plan": "15m direnç retesti veya destek kırılımı beklenir. 5m / 3m negatif delta/taker teyidi aranır.",
+        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 1587.8247 $.",
+        "futures_metrics": {
+          "data_ready": false,
+          "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
+          "status_note": "Binance Futures public endpoints returned no usable futures metrics",
+          "patch_error_sample": "https://fapi3.binance.com -> Expecting value: line 1 column 1 (char 0) | https://fapi4.binance.com -> Expecting value: line 1 column 1 (char 0)"
+        }
+      },
+      {
+        "symbol": "OPUSDT",
+        "name": "Optimism",
+        "direction": "LONG",
+        "score": 59.8,
+        "action": "İzleme / LONG eğilimi",
+        "price_change_pct": 0.8197,
+        "relative_to_btc_pct": 1.8982999999999999,
+        "score_breakdown": {
+          "base_macro": 20,
+          "trend": 25.28,
+          "volume": 5,
+          "relative_strength": 9.49,
+          "futures": 0,
+          "location": 0
+        },
+        "higher_tf": "4h / 1h",
+        "setup_tf": "30m / 15m",
+        "entry_tf": "5m",
+        "style": "Trend devamı",
+        "timeframe_note": "Üst zaman dilimi yönü bozmadan 15m-30m setup aranmalı.",
+        "reasons": [
+          "Makro rejim: SHORT ağırlıklı / risk-off.",
+          "Trend: Güçleniyor, hacim: Normal.",
+          "Fiyat değişim: 0.8197%, BTC'ye göre fark: 1.8983 puan.",
+          "Delta oranı: -, taker al/sat: -.",
+          "OI değişim: -, funding: -.",
+          "Fiyat destek/direnç arasında.",
+          "Eksik coin verisi: delta, OI değişim, taker al/sat, funding."
+        ],
+        "entry_plan": "30m / 15m destekten dönüş veya direnç üstü kapanış beklenir. 5m pozitif delta/taker teyidi aranır.",
+        "invalid_if": "Destek altı kapanış veya pozitif deltanın kaybolması. Takip destek: 0.0585 $.",
+        "futures_metrics": {
+          "data_ready": false,
+          "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
+          "status_note": "Binance Futures public endpoints returned no usable futures metrics",
+          "patch_error_sample": "https://fapi3.binance.com -> HTTP 429:  | https://fapi4.binance.com -> HTTP 429: "
+        }
+      },
+      {
+        "symbol": "ARBUSDT",
+        "name": "Arbitrum",
+        "direction": "SHORT",
+        "score": 57.6,
+        "action": "İzleme / SHORT eğilimi",
+        "price_change_pct": 0.0,
+        "relative_to_btc_pct": 1.0786,
+        "score_breakdown": {
+          "base_macro": 51,
+          "trend": 0,
+          "volume": 12,
+          "relative_strength": -5.39,
+          "futures": 0,
+          "location": 0
+        },
+        "higher_tf": "1h",
+        "setup_tf": "15m",
+        "entry_tf": "5m / 3m",
+        "style": "Seçici kısa vade",
+        "timeframe_note": "Piyasa kararsız; destek/direnç teyidi olmadan işlem aranmaz.",
+        "reasons": [
+          "Makro rejim: SHORT ağırlıklı / risk-off.",
+          "Trend: Kararsız, hacim: Artıyor.",
+          "Fiyat değişim: 0.0000%, BTC'ye göre fark: 1.0786 puan.",
+          "Delta oranı: -, taker al/sat: -.",
+          "OI değişim: -, funding: -.",
+          "Destek/direnç verisi sınırlı.",
+          "Eksik coin verisi: delta, OI değişim, taker al/sat, funding."
+        ],
+        "entry_plan": "15m direnç retesti veya destek kırılımı beklenir. 5m / 3m negatif delta/taker teyidi aranır.",
+        "invalid_if": "Direnç üstü kapanış veya negatif deltanın kaybolması. Takip direnç: 0.0006 $.",
+        "futures_metrics": {
+          "data_ready": false,
+          "source": "Binance Futures unavailable, Yahoo spot fallback used for price/volume",
+          "status_note": "Binance Futures public endpoints returned no usable futures metrics",
+          "patch_error_sample": "https://fapi3.binance.com -> HTTP 429:  | https://fapi4.binance.com -> HTTP 429: "
         }
       }
     ],
